@@ -1,0 +1,543 @@
+/* GLOBAL STYLE */
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    margin: 0px;
+    padding: 0px;
+    scroll-padding-top: 47px;
+}
+
+:root {
+    --light-purple: #ddd6ff;
+    --purple: #8544fc;
+    --blue: #615fff;
+    --violet: #9810fa;
+    --green: #00a63e;
+    --orange: #e17100;
+    --dark-purple: #7c0fe0;
+    --grey: #fbf9fa;
+    --dark-grey: #4a5565;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+
+
+span,
+a {
+    display: inline-block;
+}
+
+a {
+    text-decoration: none;
+}
+
+img {
+    max-width: 100%;
+}
+
+.header p {
+    color: var(--dark-grey);
+}
+
+.header span {
+    color: var(--dark-purple);
+    font-weight: 600;
+    border: #7c3aed50 2px solid;
+    border-radius: 20px;
+    padding: 5px 20px;
+    background-color: rgb(246, 242, 251);
+}
+
+.header h2 {
+    background: linear-gradient(to right, #8e51ff, #e12afb, blueviolet, #fe9a00, #ffb900);
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.bg-purple {
+    background-color: var(--purple);
+}
+
+.purple {
+    color: var(--purple);
+}
+
+.bg-purple-opacity {
+    background-color: #8e51ff25;
+}
+
+.bg-blue {
+    background-color: var(--blue);
+}
+
+.blue {
+    color: var(--blue);
+}
+
+.bg-blue-opacity {
+    background-color: #615fff25;
+}
+
+.violet {
+    color: var(--violet);
+}
+
+.bg-violet {
+    background-color: var(--violet);
+}
+
+.bg-violet-opacity {
+    background-color: #9810fa25;
+}
+
+.orange {
+    color: var(--orange);
+
+}
+
+.bg-orange {
+    background-color: var(--orange);
+}
+
+.bg-orange-opacity {
+    background-color: #e1710025;
+
+}
+
+.green {
+    color: var(--green);
+}
+
+.bg-green {
+    background-color: var(--green);
+}
+
+.bg-green-opacity {
+    background-color: #00a63e25;
+}
+
+/* ===================================== */
+/* NAVBAR SECTION */
+
+nav .navbar-nav .nav-link.active {
+    color: var(--purple);
+}
+
+nav .nav-link {
+    color: var(--dark-grey);
+}
+
+nav .nav-link:hover {
+    color: var(--purple);
+}
+
+.mega-menu img {
+    width: 60px;
+    height: 60px;
+}
+
+.newyork-box,
+.losangeles-box,
+.miami-box {
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 80px;
+
+
+}
+
+.newyork-box {
+
+    background-image: linear-gradient(to right, #4d179a90, #59168b90), url(../images/new-york.jpeg);
+}
+
+.losangeles-box {
+
+    background-image: linear-gradient(to right, #4d179a90, #59168b90), url(../images/los-angeles.jpeg);
+
+}
+
+.miami-box {
+
+    background-image: linear-gradient(to right, #4d179a90, #59168b90), url(../images/miami.jpeg);
+}
+
+.resources i {
+    width: 30px;
+    height: 30px;
+}
+
+.guide:hover {
+    color: var(--purple);
+}
+
+.tips:hover {
+    color: var(--green);
+}
+
+.reports:hover {
+    color: var(--violet);
+}
+
+.guide:hover,
+.tips:hover,
+.reports:hover {
+    cursor: pointer;
+}
+
+.arrow {
+    transition: all 0.2s;
+}
+
+.resource-box:hover .arrow {
+    transform: translateX(5px);
+}
+
+/* =========================================== */
+/* HERO SECTION */
+
+.hero-section {
+    background-image: linear-gradient(to right, #4d179acc, #59168bcc), url(../images/hero-bg-img.png);
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center;
+}
+
+.hero-text p {
+    color: var(--grey);
+}
+
+.hero-button {
+    transition: all 0.2s;
+    background-color: var(--violet);
+}
+
+.hero-button:hover {
+    background-color: var(--dark-purple);
+}
+
+.hero-divs p {
+    color: var(--light-purple);
+}
+
+/* =========================================== */
+/* PROPERTIES SECTION */
+
+.properties {
+    background-color: var(--grey);
+}
+
+.card {
+    overflow: hidden;
+}
+
+.card img {
+    height: 260px;
+    transition: all 0.3s;
+}
+
+.card-image img {
+    width: 36px;
+    height: 36px;
+}
+
+.card img:hover {
+    transform: scale(1.1);
+}
+
+.card i,
+.card-image .purple {
+    transition: all 0.2s;
+}
+
+.card i:hover {
+    color: red;
+}
+
+.card-image .purple:hover{
+    cursor: pointer;
+    background-color: #925fff45;
+}
+
+/* =========================================== */
+/* SERVICES SECTION */
+
+.nav-pills .nav-link.active {
+    color: var(--purple);
+    background-color: #7c3aed10;
+    border-bottom: 3px solid #7c3aed;
+}
+
+.nav-pills .nav-link {
+    border-radius: 0;
+    color: var(--dark-grey);
+    transition: all 0.1s;
+
+}
+
+.nav-pills .nav-link:hover {
+    color: var(--purple);
+    border-bottom: 3px solid #7c3aed50;
+}
+
+.tab-pane p {
+    color: var(--dark-grey);
+}
+
+.tab-pane img {
+    height: 400px;
+}
+
+.search-button {
+    transition: all 0.2s;
+}
+
+.search-button:hover {
+    background-color: var(--dark-purple);
+}
+
+.image-left-span {
+    left: -15px;
+    bottom: 20%;
+}
+
+.image-left2-span {
+    left: -15px;
+    bottom: 12%;
+}
+
+.image-right-span {
+    right: -15px;
+    bottom: 18%;
+}
+
+
+/* =========================================== */
+/* TESTIMONIALS SECTION */
+
+.testimonials {
+    background-color: #4d179a;
+}
+
+.testimonials .header p,
+.made {
+    color: var(--light-purple);
+}
+
+.testimonial-image img {
+    width: 85px;
+    height: 85px;
+}
+
+.img-content small {
+    color: #6a7282;
+}
+
+.carousel-indicators [data-bs-target] {
+    width: 12px;
+    height: 12px;
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+    width: 45px;
+    height: 45px;
+    background-size: 50%;
+
+}
+
+/* =========================================== */
+/* QUESTIONS SECTION */
+
+.questions {
+    background-color: var(--grey);
+}
+
+.accordion-button:not(.collapsed) {
+    background-color: white;
+    color: black;
+}
+
+.accordion-item button:hover {
+    background-color: var(--grey);
+}
+
+.accordion-button:focus {
+    box-shadow: none;
+    outline: none;
+}
+
+/* =========================================== */
+/* CONTACT SECTION */
+
+.contact-info {
+    background-color: #d1d5dc30;
+}
+
+.contact-cards i,
+.contact-info i {
+    width: 60px;
+    height: 60px;
+}
+
+.contact-cards small,
+.contact-info-form small,
+.accordion-body,
+.testimonial-icons small,
+.testimonial-card p {
+    color: var(--dark-grey);
+}
+
+.card-hover,
+.icon-hover,
+.card-hover:hover i {
+    transition: all 0.3s;
+}
+
+.call-us:hover,
+.visit-us:hover {
+    border-color: #8e51ff80 !important;
+}
+
+.live-chat:hover {
+    border-color: #615fff80 !important;
+}
+
+.email-us:hover {
+    
+    border-color: #ad46ff80 !important;
+}
+
+.connect i:hover {
+    background-color: rgb(255, 255, 255, 0.4) !important;
+}
+
+.card-hover:hover {
+    transform: translateY(-10px);
+
+}
+
+.card-hover:hover i,
+.icon-hover:hover {
+    transform: scale(1.1);
+}
+
+.form-check {
+    background-color: #ddd6ff80;
+}
+
+.form-button {
+    background-color: var(--violet);
+    transition: all 0.3s;
+}
+
+.form-button:hover {
+    background-color: var(--violet);
+    transform: translateY(-5px);
+}
+
+.contact {
+    position: relative;
+    overflow: hidden;
+}
+
+.shape{
+    z-index: -1;
+}
+
+
+.shape-top::before {
+    content: "";
+    position: absolute;
+    width: 100px;
+    height: 100px;
+    top: 100px;
+    right: 90px;
+    border: 4px solid #7c3aed;
+    border-radius: 50%;
+    opacity: 0.2;
+
+}
+
+.shape-top::after {
+    content: "";
+    position: absolute;
+    width: 300px;
+    height: 300px;
+    top: -100px;
+    right: -100px;
+    background: #7c3aed;
+    opacity: 0.1;
+    border-radius: 50%;
+}
+
+.shape-bottom::before {
+    content: "";
+    position: absolute;
+    width: 100px;
+    height: 100px;
+    bottom: 80px;
+    left: 125px;
+    border: 4px solid #7c3aed;
+    border-radius: 50%;
+    opacity: 0.2;
+}
+
+.shape-bottom::after {
+    content: "";
+    position: absolute;
+    width: 300px;
+    height: 300px;
+    bottom: -100px;
+    left: -100px;
+    background: #7c3aed;
+    opacity: 0.1;
+    border-radius: 50%;
+}
+
+/* ================================= */
+/* FOOTER SECTION */
+
+.footer {
+    background-color: #511795;
+}
+
+.social-icons i {
+    transition: all 0.2s;
+    background-color: #ffffff25;
+}
+
+.social-icons i:hover {
+    background-color: var(--violet);
+    transform: scale(1.1);
+}
+
+/* ================================= */
+/* MEDIA QUERY*/
+
+@media (max-width: 768px) {
+
+    .image-right-span {
+        right: 0;
+        bottom: 0;
+    }
+
+    .image-left-span,
+    .image-left2-span {
+        left: 0;
+        bottom: 0;
+    }
+
+
+}
